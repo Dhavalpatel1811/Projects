@@ -1,20 +1,21 @@
 # 👋 Hi, I'm Dhavalkumar PATEL
 
-🎓 Data Scientist — Looking for an alternance (PGE 5, aivancity Paris) from September 2026
+🎓 Data Scientist & AI Engineer — Looking for an alternance (PGE 5, aivancity Paris), available immediately
 
 ---
 
 ## About Me
 
-I'm in my final year of the Programme Grande École in AI & Data Science at aivancity in Paris, looking for a Data Science alternance starting September 2026. I've built and evaluated model pipelines (LLM evaluation, classification) delivered to real clients through aivancity's AI Clinic — from data preparation through performance-metric analysis, for Sports N Data and Deep Scouting.
+I'm in my final year of the Programme Grande École in AI & Data Science at aivancity in Paris, looking for an ML / AI Engineering alternance, available immediately. I've built and evaluated model pipelines (LLM evaluation, classification) delivered to real clients through aivancity's AI Clinic — from data preparation through performance-metric analysis, for Sports N Data and Deep Scouting.
 
-Outside of coursework, I build end-to-end personal projects to practice the skills I don't get enough hands-on time with in class — data cleaning, model building, and dashboarding.
+Outside of coursework, I build end-to-end personal projects to practice the skills I don't get enough hands-on time with in class — from data cleaning and dashboarding to agentic AI systems with LangGraph.
 
 ---
 
 ## 🛠️ Skills
 
 **ML / NLP:** Scikit-learn, TensorFlow, PyTorch, Transformers (BERT), OpenCV, LangChain, RAGAS, LLM Evaluation
+**Agentic AI:** LangGraph, Tool Calling, Agent Memory (short & long-term), Human-in-the-Loop, Langfuse
 **Languages & Tools:** Python, SQL, C++, HTML/CSS, Google Colab
 **Data Analysis:** Pandas, NumPy, Google Analytics, ETL, Data Cleaning & Structuring, Feature Engineering, Power BI, Excel, Google Sheets
 **Visualization & Reporting:** Matplotlib, Seaborn, Power BI, PowerPoint, Word
@@ -91,6 +92,24 @@ Python, Pandas, NumPy, Matplotlib
 - Aggregated each player's cumulative xT contribution across the match into a final per-player ranking
 
 🔗 [GitHub Repo](https://github.com/Dhavalpatel1811/Football_Analysis)
+
+---
+
+### 🧠 Agentic AI Assistant — Built Step by Step with LangGraph
+
+**🎯 Objective:**
+A personal AI assistant built incrementally after the LangChain Academy agentic AI course, adding one capability at a time: LLM brain → short-term memory → tools → long-term memory → human-in-the-loop actions.
+
+**🛠️ Tech Stack:**
+Python, LangGraph, LangChain, OpenAI, SQLite, Tavily, Langfuse, Gmail SMTP
+
+**📌 Highlights:**
+- Agent loop with tool calling: the LLM decides when to search the web (Tavily) or act
+- Two-level memory: per-conversation history (SQLite checkpointer) and long-term user facts shared across all threads (SQLite store)
+- Human-in-the-loop email tool: the agent drafts the email, pauses with `interrupt()`, and sends only after my approval
+- Full tracing of LLM calls, tool calls, tokens and latency with Langfuse
+
+🔗 [GitHub Repo](https://github.com/Dhavalpatel1811/langgraph-agentic-assistant)
 
 ---
 
