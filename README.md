@@ -49,7 +49,7 @@ Python, LangChain text splitters, Sentence-Transformers (all-MiniLM-L6-v2), BM25
 - FastAPI backend with input validation, per-IP rate limiting and a daily cap, plus a small web UI showing the cited evidence
 - Dockerized with embeddings built at image build time; deployed on Google Cloud Run with the API key in Secret Manager, max 1 instance and scale-to-zero
 
-🌐 [Live demo](https://sherlock-rag-914583487865.europe-west1.run.app) · 🔗 [GitHub Repo](https://github.com/Dhavalpatel1811/REPO-NAME)
+🌐 [Live demo](https://sherlock-rag-914583487865.europe-west1.run.app) · 🔗 [GitHub Repo](https://github.com/Dhavalpatel1811/RAG_for_Books)
 
 ---
 
