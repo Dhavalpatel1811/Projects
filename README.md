@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Dhavalkumar PATEL
 
-🎓 Data Scientist & AI Engineer — Looking for an alternance (PGE 5, aivancity Paris), available immediately
+🎓 ML & AI Engineer — Looking for an alternance or internship (PGE 5, aivancity Paris), available immediately
 
 ---
 
 ## About Me
 
-I'm in my final year of the Programme Grande École in AI & Data Science at aivancity in Paris, looking for an ML / AI Engineering alternance, available immediately. I've built and evaluated model pipelines (LLM evaluation, classification) delivered to real clients through aivancity's AI Clinic — from data preparation through performance-metric analysis, for Sports N Data and Deep Scouting.
+I'm in my final year of the Programme Grande École in AI & Data Science at aivancity in Paris, looking for an ML / AI Engineering alternance or internship, available immediately. I've built and evaluated model pipelines (LLM evaluation, classification) delivered to real clients through aivancity's AI Clinic — from data preparation through performance-metric analysis, for Sports N Data and Deep Scouting.
 
 Outside of coursework, I build end-to-end personal projects to practice the skills I don't get enough hands-on time with in class — from data cleaning and dashboarding to agentic AI systems with LangGraph and RAG applications deployed to the cloud.
 
@@ -14,7 +14,7 @@ Outside of coursework, I build end-to-end personal projects to practice the skil
 
 ## 🛠️ Skills
 
-**ML / NLP:** Scikit-learn, TensorFlow, PyTorch, Transformers (BERT), OpenCV, LangChain, RAGAS, LLM Evaluation
+**ML / NLP:** Scikit-learn, TensorFlow, PyTorch, Transformers (BERT), OpenCV, Contrastive learning (CLIP), LangChain, RAGAS, LLM Evaluation
 
 **RAG & Retrieval:** Chunking strategies, Sentence-Transformers embeddings, Hybrid search (semantic + BM25), FAISS, Grounded answers with citations, Retrieval evaluation (hit@k, rank analysis)
 
@@ -86,6 +86,24 @@ Python, LangGraph, LangChain, OpenAI, SQLite, Tavily, Langfuse, Gmail SMTP
 - Full tracing of LLM calls, tool calls, tokens and latency with Langfuse
 
 🔗 [GitHub Repo](https://github.com/Dhavalpatel1811/langgraph-agentic-assistant)
+
+---
+
+### 🧪 Mini CLIP from Scratch — What Does It Really Learn?
+
+**🎯 Objective:**
+A small CLIP model trained from scratch (no pretrained weights) on synthetic two-shape images, to test whether it understands relations ("left of") and colour–shape binding, or only matches words. Individual lab at aivancity.
+
+**🛠️ Tech Stack:**
+Python, PyTorch, CNN image encoder, Transformer text encoder, Contrastive learning (InfoNCE), Google Colab
+
+**📌 Highlights:**
+- "Break it" tests (relation swap, colour swap, unseen combinations) run over 3 seeds, with a bag-of-words control that stays at chance (0.50–0.51) on the relation and colour-swap tests, showing they do catch a model that ignores word order
+- Baseline scores 1.000 on retrieval, relation and colour-swap tests for familiar combinations, but only 0.84 on unseen ones: colour changes are detected (0.995), shape changes are at chance for two of the three held-out objects
+- Relation-flip hard negatives, inspired by Yuksekgonul et al. (ICLR 2023), did not change accuracy: the baseline was already perfect on what they target
+- Limits documented in the report, including the small world of 120 training scenes
+
+🔗 [GitHub Repo](https://github.com/Dhavalpatel1811/mini-clip-from-scratch)
 
 ---
 
